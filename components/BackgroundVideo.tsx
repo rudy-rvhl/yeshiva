@@ -58,8 +58,8 @@ export function BackgroundVideo() {
         />
       )}
       {/* Readability overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-navy-950/75 via-navy-950/55 to-navy-950/90" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgb(5_10_22/0.65)_100%)]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-navy-950/65 via-navy-950/40 to-navy-950/85" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgb(5_10_22/0.6)_100%)]" />
       <style>{`@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-8%,6%)}}`}</style>
     </div>
   );

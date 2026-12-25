@@ -39,7 +39,8 @@ html {
 }
 
 body {
-  @apply bg-navy-950 text-cream font-sans antialiased;
+  @apply text-cream font-sans antialiased;
+  /* no background here: it would paint over the fixed background video (z-index -10) */
   min-height: 100dvh;
 }
 

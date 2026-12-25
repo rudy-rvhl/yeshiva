@@ -13,6 +13,10 @@ set -euo pipefail
 
 URL="${1:-https://www.youtube.com/watch?v=9Im3Zkkf6Zk}"
 SEGMENTS=("5-11" "15-22" "40-43")   # start-end in seconds
+# Optional reframing per segment (ffmpeg crop, applied after the black bars are removed).
+# Segment 2 has the burned-in caption "Depuis 14 ans, la yeshiva éclaire des vies" in its
+# lower third (from ~65% of the height down): keep only the top 61%, centred on the people.
+REFRAME=("" "crop=w=ih*0.61*16/9:h=ih*0.61:x=(iw-ow)*0.48:y=0" "")
 FADE=0.6                           # cross-fade between segments (seconds)
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -31,12 +35,19 @@ if [ ! -f "$SRC" ]; then
   f=$(ls "$SRC_DIR"/source.* | head -1); [ "$f" != "$SRC" ] && ffmpeg -y -loglevel error -i "$f" -c:v libx264 -crf 16 -preset fast -an "$SRC"
 fi
 
+echo "→ Detecting black bars…"
+# letterboxed sources (cinema bars) are cropped so the background fills the screen
+CROP=$(ffmpeg -ss 2 -t 40 -i "$SRC" -vf cropdetect=24:2:0 -f null - 2>&1 | grep -o "crop=[0-9:]*" | sort | uniq -c | sort -rn | head -1 | awk '{print $2}')
+CROP=${CROP:-crop=iw:ih:0:0}
+echo "   $CROP"
+
 echo "→ Cutting segments…"
 inputs=(); i=0
 for seg in "${SEGMENTS[@]}"; do
   s=${seg%-*}; e=${seg#*-}
+  rf=${REFRAME[$i]:-}; rf=${rf:+$rf,}
   ffmpeg -y -loglevel error -ss "$s" -to "$e" -i "$SRC" -an \
-    -vf "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p" \
+    -vf "$CROP,${rf}scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=yuv420p" \
     -c:v libx264 -crf 14 -preset fast "$SRC_DIR/seg$i.mp4"
   inputs+=("$SRC_DIR/seg$i.mp4"); i=$((i+1))
 done
