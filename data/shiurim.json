@@ -1,71 +1,691 @@
 {
-  "_help": "Video classes. platform: 'youtube' or 'vimeo'. videoId: the id from the video URL (youtube.com/watch?v=THIS_PART or vimeo.com/THIS_PART). category must be one of: parasha, halacha, mussar, talmud, holidays. date: YYYY-MM-DD. Entries whose videoId starts with REPLACE are shown as placeholders.",
+  "_help": "Video classes. platform: 'youtube' or 'vimeo' (played inside the site — set 'videoId', the part after watch?v= or vimeo.com/), or 'torahbox' (opens Torah-Box in a new tab — set 'url' and 'thumbnail'). category: parasha, halacha, mussar, talmud or holidays. date: YYYY-MM-DD. duration and speaker are optional.",
   "shiurim": [
     {
-      "id": "vayechi-5787",
-      "title": { "fr": "Paracha Vaye'hi — La bénédiction des tribus", "en": "Parashat Vayechi — The Blessing of the Tribes" },
-      "description": { "fr": "Les bénédictions de Ya'akov à ses fils et leur portée pour chaque génération.", "en": "Yaakov's blessings to his sons and their meaning for every generation." },
-      "category": "parasha",
-      "platform": "youtube",
-      "videoId": "REPLACE_WITH_YOUTUBE_ID_1",
-      "date": "2026-12-24",
-      "duration": "42:10",
-      "speaker": { "fr": "Roch Yechiva", "en": "Rosh Yeshiva" }
+      "id": "tb-divorces-depressions-qu-est-ce-qu-il-nous-arrive_36488",
+      "title": {
+        "fr": "Divorces, dépressions... Qu'est-ce qu'il nous arrive ?",
+        "en": "Divorce, depression… What is happening to us?"
+      },
+      "description": {
+        "fr": "De nos jours, il existe des livres sur tous les…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/famille/chalom-bayt/divorces-depressions-qu-est-ce-qu-il-nous-arrive_36488.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/divorces-depressions-qu-est-ce-qu-il-nous-arrive_rav-israel-meir-cremisi.webp",
+      "date": "2026-12-21",
+      "duration": "14:21",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
     },
     {
-      "id": "hilchot-shabbat-1",
-      "title": { "fr": "Lois de Chabbat — Bichoul (cuisson)", "en": "Laws of Shabbat — Bishul (cooking)" },
-      "description": { "fr": "Les principes de la mélakha de cuisson et leurs applications pratiques à la cuisine moderne.", "en": "Principles of the melacha of cooking and practical applications in the modern kitchen." },
+      "id": "tb-qu-est-ce-qui-fait-de-nous-un-peuple_53268",
+      "title": {
+        "fr": "Qu'est-ce qui fait de nous un peuple ?",
+        "en": "What makes us a people?"
+      },
+      "description": {
+        "fr": "Pour être Juif, est-il suffisant d'avoir une…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/qu-est-ce-qui-fait-de-nous-un-peuple_53268.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/qu-est-ce-qui-fait-de-nous-un-peuple_rav-israel-meir-cremisi.webp",
+      "date": "2026-12-14",
+      "duration": "15:04",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-hanouka-renouer-avec-nos-valeurs_52130",
+      "title": {
+        "fr": "'Hanouka : renouer avec nos valeurs",
+        "en": "Chanukah: reconnecting with our values"
+      },
+      "description": {
+        "fr": "En quoi 'Hanouka est-il un moment de joie et de…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "holidays",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/vie-juive/fetes/hanouka/hanouka-renouer-avec-nos-valeurs_52130.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/hanouka-renouer-avec-nos-valeurs_rav-israel-meir-cremisi.webp",
+      "date": "2026-12-08",
+      "duration": "18:26",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-famille-mitsvot-est-ce-compatible_53267",
+      "title": {
+        "fr": "Famille & Mitsvot : est-ce compatible ?",
+        "en": "Family & Mitzvot: can they go together?"
+      },
+      "description": {
+        "fr": "Parfois, lorsqu'un enfant devient religieux, sa…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/techouva/famille-mitsvot-est-ce-compatible_53267.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/famille-mitsvot-est-ce-compatible_rav-israel-meir-cremisi.webp",
+      "date": "2026-11-23",
+      "duration": "11:40",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-l-hospitalite-d-avraham-traverse-les-generations_53266",
+      "title": {
+        "fr": "L'hospitalité d'Avraham traverse les générations",
+        "en": "Avraham's hospitality across the generations"
+      },
+      "description": {
+        "fr": "Dans la Torah, certaines Mitsvot ne figurent…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/l-hospitalite-d-avraham-traverse-les-generations_53266.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/l-hospitalite-d-avraham-traverse-les-generations_rav-israel-meir-cremisi.webp",
+      "date": "2026-11-16",
+      "duration": "14:14",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-capsule-beaux-parents_10186",
+      "title": {
+        "fr": "Capsule \"Beaux-parents\"",
+        "en": "Short talk: \"In-laws\""
+      },
+      "description": {
+        "fr": "Pourquoi les parents ou beaux-parents ont-ils…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/famille/chalom-bayt/capsule-beaux-parents_10186.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/capsule-beaux-parents_rav-israel-meir-cremisi.webp",
+      "date": "2026-11-12",
+      "duration": "11:23",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-sois-un-ben-adam_52128",
+      "title": {
+        "fr": "Sois un Ben Adam",
+        "en": "Be a Ben Adam"
+      },
+      "description": {
+        "fr": "Que signifient les mots Ben Adam ? En quoi…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/sois-un-ben-adam_52128.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/sois-un-ben-adam_rav-israel-meir-cremisi.webp",
+      "date": "2026-11-09",
+      "duration": "13:20",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-la-rigueur-du-rav-de-brisk_52127",
+      "title": {
+        "fr": "La rigueur du rav de Brisk",
+        "en": "The rigour of the Brisker Rav"
+      },
+      "description": {
+        "fr": "Le Rav de Brisk était particulièrement…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/la-rigueur-du-rav-de-brisk_52127.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/la-rigueur-du-rav-de-brisk_rav-israel-meir-cremisi.webp",
+      "date": "2026-11-02",
+      "duration": "12:24",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-tout-est-permis_40283",
+      "title": {
+        "fr": "Tout est permis",
+        "en": "Everything is permitted"
+      },
+      "description": {
+        "fr": "Nos Sages disent que la faute d'Adam Harichon,…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/tout-est-permis_40283.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/tout-est-permis_rav-israel-meir-cremisi.webp",
+      "date": "2026-10-30",
+      "duration": "11:29",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-fais-vivre-la-torah-encore-des-millenaires_52125",
+      "title": {
+        "fr": "Fais vivre la Torah encore des millénaires",
+        "en": "Keep the Torah alive for millennia more"
+      },
+      "description": {
+        "fr": "Qui est Chim'on Haamsouni ? Pourquoi Rabbi 'Akiva…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/fais-vivre-la-torah-encore-des-millenaires_52125.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/fais-vivre-la-torah-encore-des-millenaires_rav-israel-meir-cremisi.webp",
+      "date": "2026-10-26",
+      "duration": "11:28",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-tefila-texas-hold-em_52137",
+      "title": {
+        "fr": "Téfila Texas Hold'em",
+        "en": "Tefillah Texas Hold'em"
+      },
+      "description": {
+        "fr": "Dans notre vie, nous prions tellement de fois !…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/vie-juive/mitsvot/tefila-priere/tefila-texas-hold-em_52137.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/tefila-texas-hold-em_rav-israel-meir-cremisi.webp",
+      "date": "2026-10-19",
+      "duration": "13:47",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-capsule-cadeau-d-hachem_12323",
+      "title": {
+        "fr": "Capsule \"Le grand cadeau d'Hachem\"",
+        "en": "Short talk: \"Hashem's great gift\""
+      },
+      "description": {
+        "fr": "À travers des propos du Maguid de Douvna,…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/capsule-cadeau-d-hachem_12323.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/capsule-cadeau-d-hachem-a-l-humanite_rav-israel-meir-cremisi.webp",
+      "date": "2026-10-12",
+      "duration": "7:46",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-comment-fonctionnent-les-hommes-et-les-femmes_31278",
+      "title": {
+        "fr": "Comment fonctionnent les hommes et les femmes ?",
+        "en": "How do men and women work?"
+      },
+      "description": {
+        "fr": "En quoi les hommes et les femmes sont-ils si…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/famille/chalom-bayt/comment-fonctionnent-les-hommes-et-les-femmes_31278.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/comment-fonctionnent-les-hommes-et-les-femmes_rav-israel-meir-cremisi.webp",
+      "date": "2026-10-08",
+      "duration": "13:16",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-la-priere-quotidienne-ce-n-est-pas-banal_13402",
+      "title": {
+        "fr": "La prière quotidienne, ce n'est pas banal",
+        "en": "Daily prayer is nothing ordinary"
+      },
+      "description": {
+        "fr": "La Mitsva de prier se présente à…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/vie-juive/mitsvot/tefila-priere/la-priere-quotidienne-ce-n-est-pas-banal_13402.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/faire-une-priere-quotidienne-pas-banale_rav-israel-meir-cremisi.webp",
+      "date": "2026-10-05",
+      "duration": "8:32",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-tuer-le-temps-ou-tuer-par-le-temps_33592",
+      "title": {
+        "fr": "Tuer le temps ou tué par le temps ?",
+        "en": "Killing time, or killed by time?"
+      },
+      "description": {
+        "fr": "Quelle est l'utilité de Hochaana Rabba, si…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "holidays",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/vie-juive/fetes/hochaana-rabba/tuer-le-temps-ou-tuer-par-le-temps_33592.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/tuer-le-temps-ou-tuer-par-le-temps_rav-israel-meir-cremisi.webp",
+      "date": "2026-10-02",
+      "duration": "36:05",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-ecoute-israel_52126",
+      "title": {
+        "fr": "Écoute Israël !",
+        "en": "Hear O Israel!"
+      },
+      "description": {
+        "fr": "Pourquoi les mots Chéma' Israël sont-ils…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/ecoute-israel_52126.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/ecoute-israel_rav-israel-meir-cremisi.webp",
+      "date": "2026-09-28",
+      "duration": "15:41",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-l-ia-nous-flatte-et-nous-isole_52906",
+      "title": {
+        "fr": "L'IA nous flatte... et nous isole",
+        "en": "AI flatters us… and isolates us"
+      },
+      "description": {
+        "fr": "Ce cours met en exergue les bienfaits et les…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "mussar",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/etudes-ethique-juive/pensee-juive/l-ia-nous-flatte-et-nous-isole_52906.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/l-ia-nous-flatte-et-nous-isole_rav-israel-meir-cremisi.webp",
+      "date": "2026-09-22",
+      "duration": "16:26",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-ce-que-le-chofar-nous-dit-vraiment_52904",
+      "title": {
+        "fr": "Ce que le Chofar nous dit vraiment",
+        "en": "What the Shofar is really telling us"
+      },
+      "description": {
+        "fr": "Pourquoi et comment depuis Roch Hachana jusqu'à…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "holidays",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/vie-juive/fetes/yom-kippour/ce-que-le-chofar-nous-dit-vraiment_52904.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/ce-que-le-chofar-nous-dit-vraiment_rav-israel-meir-cremisi.webp",
+      "date": "2026-09-15",
+      "duration": "14:16",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-ta-nouvelle-annee-un-pas-a-la-fois_52905",
+      "title": {
+        "fr": "Ta nouvelle année : un pas à la fois",
+        "en": "Your new year: one step at a time"
+      },
+      "description": {
+        "fr": "Peut-on savoir à quel moment de Roch Hachana…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "holidays",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/vie-juive/fetes/roch-hachana/ta-nouvelle-annee-un-pas-a-la-fois_52905.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/ta-nouvelle-annee-un-pas-a-la-fois_rav-israel-meir-cremisi.webp",
+      "date": "2026-09-11",
+      "duration": "15:22",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "tb-torah-tefila-techouva_40960",
+      "title": {
+        "fr": "Torah + Téfila = Téchouva",
+        "en": "Torah + Tefillah = Teshuvah"
+      },
+      "description": {
+        "fr": "En quoi l'étude de la Torah et la Téfila…",
+        "en": "Video class on Torah-Box (in French)."
+      },
+      "category": "holidays",
+      "platform": "torahbox",
+      "url": "https://www.torah-box.com/vie-juive/fetes/roch-hachana/torah-tefila-techouva_40960.html",
+      "thumbnail": "https://media.torah-box.com/broadcast/384x216/rav-israel-meir-cremisi/torah-tefila-techouva_rav-israel-meir-cremisi.webp",
+      "date": "2026-09-06",
+      "duration": "12:14",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "yt-MAXrFDIuDwc",
+      "title": {
+        "fr": "'Halav Israël — Qu'est-ce que le lait surveillé et pourquoi est-ce si important ?",
+        "en": "Chalav Yisrael — What is supervised milk and why does it matter?"
+      },
+      "description": {
+        "fr": "Cours enregistré.",
+        "en": "Recorded class (in French)."
+      },
       "category": "halacha",
       "platform": "youtube",
-      "videoId": "REPLACE_WITH_YOUTUBE_ID_2",
-      "date": "2026-12-18",
-      "duration": "35:48",
-      "speaker": { "fr": "Roch Yechiva", "en": "Rosh Yeshiva" }
+      "videoId": "MAXrFDIuDwc",
+      "date": "2026-01-04",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
     },
     {
-      "id": "baba-metsia-2a",
-      "title": { "fr": "Baba Metsia 2a — Chnayim O'hazin", "en": "Bava Metzia 2a — Shnayim Ochazin" },
-      "description": { "fr": "Introduction au premier chapitre de Baba Metsia : deux personnes tenant un talit.", "en": "Introduction to the first chapter of Bava Metzia: two people holding a garment." },
-      "category": "talmud",
+      "id": "yt-lz-l6yrsVdQ",
+      "title": {
+        "fr": "La ché'hita en pratique",
+        "en": "Shechita in practice"
+      },
+      "description": {
+        "fr": "Cours enregistré.",
+        "en": "Recorded class (in French)."
+      },
+      "category": "halacha",
       "platform": "youtube",
-      "videoId": "REPLACE_WITH_YOUTUBE_ID_3",
-      "date": "2026-12-15",
-      "duration": "58:02",
-      "speaker": { "fr": "Roch Yechiva", "en": "Rosh Yeshiva" }
+      "videoId": "lz-l6yrsVdQ",
+      "date": "2025-08-06",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
     },
     {
-      "id": "mesilat-yesharim-1",
-      "title": { "fr": "Messilat Yecharim — Le devoir de l'homme", "en": "Mesillat Yesharim — Man's Duty in His World" },
-      "description": { "fr": "Premier chapitre du classique du Ram'hal sur le service divin.", "en": "The first chapter of the Ramchal's classic on divine service." },
-      "category": "mussar",
-      "platform": "vimeo",
-      "videoId": "REPLACE_WITH_VIMEO_ID_1",
-      "date": "2026-12-10",
-      "duration": "27:15",
-      "speaker": { "fr": "Roch Yechiva", "en": "Rosh Yeshiva" }
-    },
-    {
-      "id": "chanukah-lights",
-      "title": { "fr": "'Hanoucca — Le secret des lumières", "en": "Chanukah — The Secret of the Lights" },
-      "description": { "fr": "Pourquoi allume-t-on des bougies, et que représentent-elles pour nous aujourd'hui ?", "en": "Why do we light candles, and what do they mean for us today?" },
+      "id": "yt-8B9MsLKkM8E",
+      "title": {
+        "fr": "Chavouot",
+        "en": "Shavuot"
+      },
+      "description": {
+        "fr": "Cours enregistré le 25 mai 2025",
+        "en": "Class recorded on May 25, 2025 (in French)."
+      },
       "category": "holidays",
       "platform": "youtube",
-      "videoId": "REPLACE_WITH_YOUTUBE_ID_4",
-      "date": "2026-12-04",
-      "duration": "31:40",
-      "speaker": { "fr": "Roch Yechiva", "en": "Rosh Yeshiva" }
+      "videoId": "8B9MsLKkM8E",
+      "date": "2025-05-26",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
     },
     {
-      "id": "tefilla-kavana",
-      "title": { "fr": "La kavana dans la prière", "en": "Kavanah in Prayer" },
-      "description": { "fr": "Comment transformer la prière quotidienne en un véritable dialogue.", "en": "How to turn daily prayer into a true conversation." },
+      "id": "yt-corjY7KnT8M",
+      "title": {
+        "fr": "La mitsva de séfirat ha'Omer",
+        "en": "The mitzvah of Sefirat HaOmer"
+      },
+      "description": {
+        "fr": "Cours enregistré le 9 mai 2025",
+        "en": "Class recorded on May 9, 2025 (in French)."
+      },
+      "category": "halacha",
+      "platform": "youtube",
+      "videoId": "corjY7KnT8M",
+      "date": "2025-05-16",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-_ZxyKz1VhIU",
+      "title": {
+        "fr": "Halakhot générales et cas particulier d'érev Pessa'h Chabbat",
+        "en": "General laws and the special case of Erev Pesach on Shabbat"
+      },
+      "description": {
+        "fr": "Cours enregistré.",
+        "en": "Recorded class (in French)."
+      },
+      "category": "halacha",
+      "platform": "youtube",
+      "videoId": "_ZxyKz1VhIU",
+      "date": "2025-03-28",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-NmHbRr3MrMg",
+      "title": {
+        "fr": "Quels frais peut-on déduire du maasser ? (3e partie)",
+        "en": "Which expenses may be deducted from maaser? (part 3)"
+      },
+      "description": {
+        "fr": "Cours enregistré le 3 janvier 2025",
+        "en": "Class recorded on January 3, 2025 (in French)."
+      },
+      "category": "halacha",
+      "platform": "youtube",
+      "videoId": "NmHbRr3MrMg",
+      "date": "2025-01-14",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-r6aUQ6ZGjSk",
+      "title": {
+        "fr": "Quels frais peut-on déduire du maasser ? (2e partie)",
+        "en": "Which expenses may be deducted from maaser? (part 2)"
+      },
+      "description": {
+        "fr": "Cours enregistré le 20 décembre 2024",
+        "en": "Class recorded on December 20, 2024 (in French)."
+      },
+      "category": "halacha",
+      "platform": "youtube",
+      "videoId": "r6aUQ6ZGjSk",
+      "date": "2025-01-08",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-PcAeFB5HAhA",
+      "title": {
+        "fr": "Quels frais peut-on déduire du maasser ? (1re partie)",
+        "en": "Which expenses may be deducted from maaser? (part 1)"
+      },
+      "description": {
+        "fr": "Cours enregistré le 6 décembre 2024",
+        "en": "Class recorded on December 6, 2024 (in French)."
+      },
+      "category": "halacha",
+      "platform": "youtube",
+      "videoId": "PcAeFB5HAhA",
+      "date": "2025-01-05",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-dGTMbbyGhf4",
+      "title": {
+        "fr": "La différence entre tsédaka et maasser (2)",
+        "en": "The difference between tzedakah and maaser (2)"
+      },
+      "description": {
+        "fr": "Cours enregistré le 22 novembre 2024",
+        "en": "Class recorded on November 22, 2024 (in French)."
+      },
+      "category": "halacha",
+      "platform": "youtube",
+      "videoId": "dGTMbbyGhf4",
+      "date": "2024-11-24",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-m_-0jkrEfbo",
+      "title": {
+        "fr": "La différence entre tsédaka et maasser (1)",
+        "en": "The difference between tzedakah and maaser (1)"
+      },
+      "description": {
+        "fr": "Cours enregistré le 15 novembre 2024",
+        "en": "Class recorded on November 15, 2024 (in French)."
+      },
+      "category": "halacha",
+      "platform": "youtube",
+      "videoId": "m_-0jkrEfbo",
+      "date": "2024-11-20",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-N_zJ0YxS3HI",
+      "title": {
+        "fr": "La femme, pilier du foyer — Les nouveaux défis d'aujourd'hui",
+        "en": "The woman, pillar of the home — Today's new challenges"
+      },
+      "description": {
+        "fr": "Cours enregistré le 7 novembre 2024",
+        "en": "Class recorded on November 7, 2024 (in French)."
+      },
       "category": "mussar",
       "platform": "youtube",
-      "videoId": "REPLACE_WITH_YOUTUBE_ID_5",
-      "date": "2026-11-27",
-      "duration": "24:05",
-      "speaker": { "fr": "Roch Yechiva", "en": "Rosh Yeshiva" }
+      "videoId": "N_zJ0YxS3HI",
+      "date": "2024-11-11",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-HGihGOhwg7I",
+      "title": {
+        "fr": "03 — Lekh Lekha",
+        "en": "03 — Lech Lecha"
+      },
+      "description": {
+        "fr": "Cours enregistré le 18 février 2019",
+        "en": "Class recorded on February 18, 2019 (in French)."
+      },
+      "category": "parasha",
+      "platform": "youtube",
+      "videoId": "HGihGOhwg7I",
+      "date": "2024-11-06",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
+    },
+    {
+      "id": "yt-jyvmjHuS2qc",
+      "title": {
+        "fr": "Noa'h — La force de la prière",
+        "en": "Noach — The power of prayer"
+      },
+      "description": {
+        "fr": "Cours enregistré le 31 octobre 2024",
+        "en": "Class recorded on October 31, 2024 (in French)."
+      },
+      "category": "parasha",
+      "platform": "youtube",
+      "videoId": "jyvmjHuS2qc",
+      "date": "2024-11-01",
+      "speaker": {
+        "fr": "Rav Israël-Meïr Crémisi",
+        "en": "Rabbi Israel-Meir Cremisi"
+      }
+    },
+    {
+      "id": "yt-p-2Pr6_g0uY",
+      "title": {
+        "fr": "02 — Noa'h",
+        "en": "02 — Noach"
+      },
+      "description": {
+        "fr": "Cours enregistré en 2019",
+        "en": "Class recorded in 2019 (in French)."
+      },
+      "category": "parasha",
+      "platform": "youtube",
+      "videoId": "p-2Pr6_g0uY",
+      "date": "2024-10-28",
+      "speaker": {
+        "fr": "Rav Ephraïm Crémisi",
+        "en": "Rabbi Ephraim Cremisi"
+      }
     }
   ]
 }

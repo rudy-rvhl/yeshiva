@@ -82,7 +82,7 @@ const fr = {
   },
   shiurim: {
     title: "Chiourim vidéo",
-    subtitle: "Les cours du Rav — Paracha, Halakha, Moussar, Talmud et fêtes.",
+    subtitle: "Les cours du Rav Israël-Meïr Crémisi et du Rav Ephraïm Crémisi — Paracha, Halakha, Moussar et fêtes.",
     search: "Rechercher un chiour…",
     all: "Tous",
     categories: { parasha: "Paracha", halacha: "Halakha", mussar: "Moussar", talmud: "Talmud", holidays: "Fêtes" },
@@ -91,6 +91,7 @@ const fr = {
     theater: "Mode cinéma",
     exitTheater: "Quitter le mode cinéma",
     placeholder: "Vidéo à venir — ajoutez l'identifiant de la vidéo dans data/shiurim.json.",
+    watchOn: "Regarder sur Torah-Box",
   },
   donate: {
     title: "Tsédaka — Soutenir la Yeshiva",
@@ -255,7 +256,7 @@ const en: Dictionary = {
   },
   shiurim: {
     title: "Video Shiurim",
-    subtitle: "The Rabbi's classes — Parasha, Halacha, Mussar, Talmud and Holidays.",
+    subtitle: "Classes by Rabbi Israel-Meir Cremisi and Rabbi Ephraim Cremisi — Parasha, Halacha, Mussar and Holidays.",
     search: "Search shiurim…",
     all: "All",
     categories: { parasha: "Parasha", halacha: "Halacha", mussar: "Mussar", talmud: "Talmud", holidays: "Holidays" },
@@ -264,6 +265,7 @@ const en: Dictionary = {
     theater: "Theater mode",
     exitTheater: "Exit theater mode",
     placeholder: "Video coming soon — add the video id in data/shiurim.json.",
+    watchOn: "Watch on Torah-Box",
   },
   donate: {
     title: "Tzedakah — Support the Yeshiva",
