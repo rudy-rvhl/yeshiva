@@ -4,7 +4,7 @@ Bilingual (French / English) website for the Yeshiva, built with **Next.js (App 
 
 - Opening cinematic: the Heikhal opens, the camera pushes inside, the light blooms, and the site appears
 - Full-screen looping background video behind the whole site, with a pause/play button in the footer
-- Minyanim (weekdays / Shabbat / Rosh Chodesh / holidays). Times tied to sunset are calculated automatically
+- Minyanim synced automatically from the Yeshiva's calendar on montreal.zmanim.now (next 7 days, with Shabbat / Rosh Chodesh / holidays marked)
 - Shabbat & Parasha updated every week from the **Hebcal API**, with an offline fallback
 - Video shiurim library with search, category filters and theater mode
 - Stripe donations: one-time or monthly, Chai presets, dedications, tax-receipt request, **Parnas Hayom**
@@ -67,7 +67,8 @@ Make sure you have permission to use the footage.
 | File | What to edit |
 |---|---|
 | `data/site.ts` | Name, address, phone, email, map pin, WhatsApp link, charity number, Rosh Yeshiva text and bio, mission, history, leadership |
-| `data/minyanim.json` | Prayer times. `time: "07:00"` **or** `relative: "sunset"` / `"candles"` / `"havdalah"` + `offset` in minutes. `days`: 0 = Sunday … 6 = Saturday |
+| *(nothing to edit)* | **Minyanim** come live from [montreal.zmanim.now](https://montreal.zmanim.now/beth-yosef-meir-rav-cremesi): change a time there and the site follows within 30 minutes |
+| `data/minyanim.json` | Backup schedule, used only if zmanim.now is unreachable. `time: "07:00"` **or** `relative: "sunset"` / `"candles"` / `"havdalah"` + `offset` in minutes. `days`: 0 = Sunday … 6 = Saturday |
 | `data/shiurim.json` | Video classes. YouTube/Vimeo play inside the site (`videoId`); Torah-Box entries open Torah-Box (`url`, `thumbnail`) |
 | `data/announcements.json` | Events. Past events disappear by themselves; `highlight: true` puts one in the banner on the home page |
 | `data/donations.ts` | Preset amounts, min/max, Parnas Hayom options and prices |
@@ -82,12 +83,17 @@ Every text has a French (`fr`) and English (`en`) version. Values in `[brackets]
 - **FR | EN** switcher in the navigation bar and footer; the choice is remembered (cookie).
 - First visit: the browser's language is used, otherwise French (`NEXT_PUBLIC_DEFAULT_LOCALE`).
 
-## 5. Shabbat times (Hebcal)
+## 5. Minyanim (zmanim.now)
+`/api/minyanim` reads the Yeshiva's page on montreal.zmanim.now (`ZMANIM_NOW_URL`): one page per day, today + 6 days, cached 30 minutes.
+The minyanim page, the "next minyan" widget and the home page all use it. If zmanim.now is down or changes its layout,
+the site shows the backup schedule from `data/minyanim.json` with a note asking visitors to check zmanim.now.
+
+## 6. Shabbat times (Hebcal)
 `/api/shabbat` calls `https://www.hebcal.com/shabbat` and `https://www.hebcal.com/hebcal` (cached 1 h) for the location in `.env.local`
-(defaults to Côte Saint-Luc: 18 min candle lighting, Havdalah 50 min). If Hebcal is unreachable,
+(defaults to the Yeshiva, 5771 avenue Eldridge: 18 min candle lighting, Havdalah 50 min). If Hebcal is unreachable,
 the same data is calculated locally with `@hebcal/core`. Parasha names are given in English, French and Hebrew.
 
-## 6. Donations (Stripe)
+## 7. Donations (Stripe)
 1. Create an account at https://dashboard.stripe.com and copy the keys into `.env.local`
    (`NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY`, `STRIPE_SECRET_KEY`).
 2. **Payment methods**: Dashboard → Settings → Payment methods. Enable cards, Apple Pay, Google Pay,
@@ -103,11 +109,11 @@ Dedication, Parnas Hayom date, tax-receipt request and mailing address are store
 
 > Interac Online is not offered by Stripe for online payments; Canadian bank payments go through ACSS pre-authorized debit.
 
-## 7. Contact form & newsletter
+## 8. Contact form & newsletter
 Set `RESEND_API_KEY`, `EMAIL_FROM` and `CONTACT_TO_EMAIL` (https://resend.com). With `RESEND_AUDIENCE_ID`, newsletter sign-ups are
 added to that audience; otherwise the office receives an email for each sign-up. Without these keys, messages are only written to the server log.
 
-## 8. Accessibility & mobile
+## 9. Accessibility & mobile
 - The intro can be skipped, works with the keyboard (Enter), and is replaced by a simple fade when the system asks for reduced motion.
 - The intro is shown once per browser session (`sessionStorage`). **"Replay intro"** in the footer plays it again.
 - Background video: lighter file on phones, not loaded when data saver is on, paused by default with reduced motion, and a pause button in the footer.

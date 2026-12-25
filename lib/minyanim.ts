@@ -3,7 +3,7 @@ import type { Bi } from "./i18n/config";
 import type { CalendarLocation } from "./jewish";
 import raw from "@/data/minyanim.json";
 
-export type Prayer = "shacharit" | "mincha" | "arvit";
+export type Prayer = "shacharit" | "mincha" | "arvit" | "mincha-arvit";
 export type Minyan = {
   id: string;
   prayer: Prayer;
@@ -21,8 +21,8 @@ export const schedule = raw as unknown as Schedule;
 /** Default location (client side, before /api/shabbat answers) */
 export const DEFAULT_LOCATION: CalendarLocation = {
   name: "Côte Saint-Luc, QC",
-  lat: 45.4747,
-  lng: -73.6553,
+  lat: 45.46605,
+  lng: -73.66973,
   tzid: "America/Toronto",
   candleMinutes: 18,
   havdalahMinutes: 50,

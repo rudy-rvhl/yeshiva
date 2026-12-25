@@ -48,7 +48,7 @@ const fr = {
   },
   minyanim: {
     title: "Horaires des offices",
-    subtitle: "Cha'harit, Min'ha et Arvit — mis à jour chaque semaine.",
+    subtitle: "Cha'harit, Min'ha et Arvit — toujours à jour",
     tabs: { weekday: "Semaine", shabbat: "Chabbat", roshChodesh: "Roch 'Hodech", holidays: "Fêtes" },
     prayers: { shacharit: "Cha'harit", mincha: "Min'ha", arvit: "Arvit" },
     days: "Jours",
@@ -62,6 +62,12 @@ const fr = {
     },
     todayIs: "Aujourd'hui",
     note: "Les horaires liés au coucher du soleil sont calculés automatiquement pour Côte Saint-Luc.",
+    week: "Les 7 prochains jours",
+    noneListed: "Aucun office indiqué pour ce jour.",
+    noneThisWeek: "Aucun office indiqué cette semaine.",
+    liveSource: "Horaires synchronisés automatiquement avec",
+    fallbackSource: "Horaires de secours — vérifiez sur",
+    updated: "mis à jour à",
     weekdayNames: ["Dim", "Lun", "Mar", "Mer", "Jeu", "Ven", "Chab"],
   },
   shabbat: {
@@ -222,7 +228,7 @@ const en: Dictionary = {
   },
   minyanim: {
     title: "Prayer Times",
-    subtitle: "Shacharit, Mincha and Arvit — updated every week.",
+    subtitle: "Shacharit, Mincha and Arvit — always up to date",
     tabs: { weekday: "Weekdays", shabbat: "Shabbat", roshChodesh: "Rosh Chodesh", holidays: "Holidays" },
     prayers: { shacharit: "Shacharit", mincha: "Mincha", arvit: "Arvit" },
     days: "Days",
@@ -236,6 +242,12 @@ const en: Dictionary = {
     },
     todayIs: "Today",
     note: "Times tied to sunset are calculated automatically for Côte Saint-Luc.",
+    week: "The next 7 days",
+    noneListed: "No minyan listed for this day.",
+    noneThisWeek: "No minyan listed this week.",
+    liveSource: "Times synced automatically with",
+    fallbackSource: "Backup times — please check",
+    updated: "updated at",
     weekdayNames: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Shab"],
   },
   shabbat: {

@@ -27,6 +27,10 @@ export function AboutPage() {
           <section className="glass-gold h-full p-8">
             <p className="eyebrow">{t.about.mission}</p>
             <p className="mt-4 font-serif text-2xl leading-relaxed">{L(site.mission)}</p>
+            <div className="mt-6 flex flex-wrap gap-2 text-sm">
+              <span className="rounded-full border border-gold/50 px-3 py-1 text-gold-light">{L(site.nusach)}</span>
+            </div>
+            <p className="mt-3 text-sm text-cream-dim">{L(site.community)}</p>
           </section>
         </Reveal>
         <Reveal delay={0.1}>
@@ -39,23 +43,19 @@ export function AboutPage() {
 
       <section className="mt-12">
         <Reveal><h2 className="mb-6 font-serif text-3xl font-semibold sm:text-4xl">{t.about.leadership}</h2></Reveal>
-        <div className="grid gap-6 lg:grid-cols-3">
-          <Reveal className="lg:col-span-3">
-            <article className="glass flex flex-col gap-6 p-8 sm:flex-row">
-              <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border-2 border-gold/50 bg-navy-800 font-hebrew text-4xl text-gold-light">ר</div>
-              <div>
-                <p className="font-serif text-2xl font-semibold text-gold-light">{L(site.roshYeshiva.name)}</p>
-                <p className="text-sm tracking-widest text-cream/60 uppercase">{L(site.roshYeshiva.title)}</p>
-                <p className="mt-4 leading-relaxed text-cream-dim">{L(site.roshYeshiva.bio)}</p>
-              </div>
-            </article>
-          </Reveal>
-          {site.leadership.map((p, i) => (
+        <div className="grid gap-6 lg:grid-cols-2">
+          {[
+            { name: site.roshYeshiva.name, role: site.roshYeshiva.title, bio: site.roshYeshiva.bio },
+            ...site.leadership.map((p) => ({ name: p.name, role: p.role, bio: p.bio })),
+          ].map((p, i) => (
             <Reveal key={i} delay={0.05 * i}>
-              <article className="glass h-full p-6">
-                <p className="font-serif text-xl font-semibold">{L(p.name)}</p>
-                <p className="text-xs tracking-widest text-gold uppercase">{L(p.role)}</p>
-                <p className="mt-3 text-sm text-cream-dim">{L(p.bio)}</p>
+              <article className="glass flex h-full flex-col gap-5 p-8 sm:flex-row">
+                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-2 border-gold/50 bg-navy-800 font-hebrew text-3xl text-gold-light">ר</div>
+                <div>
+                  <p className="font-serif text-2xl font-semibold text-gold-light">{L(p.name)}</p>
+                  <p className="text-xs tracking-widest text-cream/60 uppercase">{L(p.role)}</p>
+                  <p className="mt-4 leading-relaxed text-cream-dim">{L(p.bio)}</p>
+                </div>
               </article>
             </Reveal>
           ))}

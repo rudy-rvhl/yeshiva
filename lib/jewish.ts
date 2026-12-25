@@ -35,8 +35,8 @@ export function locationFromEnv(): CalendarLocation {
   const hav = process.env.HEBCAL_HAVDALAH_MINUTES;
   return {
     name: process.env.HEBCAL_CITY_NAME || "Côte Saint-Luc, QC",
-    lat: num(process.env.HEBCAL_LATITUDE, 45.4747),
-    lng: num(process.env.HEBCAL_LONGITUDE, -73.6553),
+    lat: num(process.env.HEBCAL_LATITUDE, 45.46605),
+    lng: num(process.env.HEBCAL_LONGITUDE, -73.66973),
     tzid: process.env.HEBCAL_TZID || "America/Toronto",
     geonameid: process.env.HEBCAL_GEONAMEID || undefined,
     candleMinutes: num(process.env.HEBCAL_CANDLE_MINUTES, 18),
