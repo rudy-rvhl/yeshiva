@@ -41,7 +41,6 @@ export function HeikhalIntro({ onDone }: { onDone: () => void }) {
       });
     Promise.all([load(intro.closedImage), load(intro.openImage)]).then(([a, b]) => alive && setPhotos(a && b));
     setDebug(new URLSearchParams(window.location.search).has("introDebug"));
-    buttonRef.current?.focus({ preventScroll: true });
     return () => {
       alive = false;
     };

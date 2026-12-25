@@ -16,9 +16,9 @@ export const intro = {
   closedImage: "/assets/heikhal-closed.jpg",
   openImage: "/assets/heikhal-open.jpg",
   /** width / height of the two photos */
-  aspectRatio: 16 / 9,
-  /** Door rectangle in % of the image */
-  doors: { x: 38.5, y: 26, width: 23, height: 52 },
+  aspectRatio: 2752 / 1536,
+  /** Door rectangle in % of the image (fitted to the fal.ai photos) */
+  doors: { x: 41.5, y: 35.5, width: 17.1, height: 44.0 },
   /** Logo shown in the foreground */
   logo: "/assets/logo.png",
   /** sessionStorage key — once set, the intro is skipped for the session */
