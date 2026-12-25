@@ -62,8 +62,18 @@ async function fetchDay(date: string) {
 }
 
 let lastFailure = 0;
+/** In-memory cache (per server instance) — also works on hosts without Next's fetch cache, e.g. Cloudflare */
+let memo: { at: number; day: string; data: LiveSchedule } | null = null;
 
 export async function getLiveSchedule(now = new Date()): Promise<LiveSchedule> {
+  const todayKey = isoDay(localToday(locationFromEnv().tzid, now));
+  if (memo && memo.day === todayKey && Date.now() - memo.at < REVALIDATE * 1000) return memo.data;
+  const data = await loadSchedule(now);
+  if (data.source === "zmanim.now") memo = { at: Date.now(), day: todayKey, data };
+  return data;
+}
+
+async function loadSchedule(now: Date): Promise<LiveSchedule> {
   const loc = locationFromEnv();
   const today = localToday(loc.tzid, now);
   const dates = Array.from({ length: DAYS }, (_, i) => {

@@ -1,0 +1,22 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Must match the Worker / project name in the Cloudflare dashboard
+	"name": "yeshiva",
+	"main": ".open-next/worker.js",
+	"compatibility_date": "2026-12-17",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"services": [
+		{
+			// Self-reference used by OpenNext for caching — the service name MUST equal "name" above
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "yeshiva"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}

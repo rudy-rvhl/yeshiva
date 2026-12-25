@@ -19,7 +19,20 @@ async function getJson(url: string): Promise<{ items?: HebcalItem[] }> {
  * (https://www.hebcal.com/home/197/shabbat-times-rest-api).
  * Falls back to an identical local calculation if Hebcal is unreachable.
  */
+let memo: { at: number; data: ShabbatInfo } | null = null;
+
 export async function getShabbatInfo(): Promise<ShabbatInfo> {
+  // in-memory cache (per server instance) — the Hebrew date part is recomputed on every call
+  if (memo && Date.now() - memo.at < 30 * 60 * 1000) {
+    const loc = locationFromEnv();
+    return { ...memo.data, hebrewDate: hebrewDate(loc, new Date()), generatedAt: new Date().toISOString() };
+  }
+  const data = await fetchShabbatInfo();
+  if (data.source === "hebcal") memo = { at: Date.now(), data };
+  return data;
+}
+
+async function fetchShabbatInfo(): Promise<ShabbatInfo> {
   const loc = locationFromEnv();
   const now = new Date();
   if (Date.now() - lastFailure < 10 * 60 * 1000) return localShabbatInfo(loc, now);

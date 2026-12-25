@@ -20,7 +20,23 @@ cp .env.example .env.local     # then fill in the values
 npm run dev                    # http://localhost:3000
 ```
 
-Production: `npm run build && npm start` (or deploy to Vercel. Add the same environment variables there).
+Production: `npm run build && npm start`, or deploy to **Cloudflare Workers** or **Vercel** (below).
+
+### Deploying on Cloudflare Workers
+The repository is already set up for Cloudflare ([OpenNext adapter](https://opennext.js.org/cloudflare)): `wrangler.jsonc`, `open-next.config.ts`.
+
+1. Cloudflare dashboard → **Workers & Pages → Create → Import a repository** → pick this repo.
+2. Keep the defaults: build command **`npm run build`**, deploy command **`npx wrangler deploy`**.
+   (On Cloudflare, `npm run build` automatically turns the Next.js build into a Worker; see `scripts/cloudflare-postbuild.mjs`.)
+3. The Worker must be named **`yeshiva`**, the `name` in `wrangler.jsonc`. If you name it differently in the dashboard,
+   change **both** `name` and `services[0].service` in `wrangler.jsonc` to that same name.
+4. Variables: `NEXT_PUBLIC_*` values go in **Settings → Build → Variables** (they are needed at build time);
+   secret keys (`STRIPE_SECRET_KEY`, `RESEND_API_KEY`…) go in **Settings → Variables and Secrets**.
+
+From your computer: `npm run cf:preview` (local preview in the Workers runtime) or `npm run cf:deploy`.
+
+### Deploying on Vercel
+Import the repository at vercel.com/new; no settings to change. Add the environment variables in the project settings.
 
 ---
 
