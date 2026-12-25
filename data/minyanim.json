@@ -1,0 +1,280 @@
+{
+  "_help": "Prayer schedule. 'time' is a fixed clock time (24h, HH:MM). Instead of 'time' you can use 'relative': 'sunset' | 'candles' | 'havdalah' with 'offset' in minutes (negative = before). 'days' uses 0=Sunday … 6=Saturday. Notes are optional.",
+  "weekday": [
+    {
+      "id": "shacharit-vatikin",
+      "prayer": "shacharit",
+      "label": {
+        "fr": "Cha'harit Vatikin",
+        "en": "Shacharit Vatikin"
+      },
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "time": "06:00",
+      "notes": [
+        {
+          "fr": "Talit & Téfilines",
+          "en": "Tallit & Tefillin"
+        }
+      ]
+    },
+    {
+      "id": "shacharit-1",
+      "prayer": "shacharit",
+      "label": {
+        "fr": "Cha'harit",
+        "en": "Shacharit"
+      },
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "time": "07:00",
+      "notes": [
+        {
+          "fr": "Daf Yomi à 6h15 avant Cha'harit",
+          "en": "Daf Yomi at 6:15 before Shacharit"
+        },
+        {
+          "fr": "Talit & Téfilines",
+          "en": "Tallit & Tefillin"
+        }
+      ]
+    },
+    {
+      "id": "shacharit-sunday",
+      "prayer": "shacharit",
+      "label": {
+        "fr": "Cha'harit",
+        "en": "Shacharit"
+      },
+      "days": [
+        0
+      ],
+      "time": "08:00",
+      "notes": [
+        {
+          "fr": "Petit-déjeuner et chiour après l'office",
+          "en": "Breakfast and shiur after davening"
+        }
+      ]
+    },
+    {
+      "id": "mincha",
+      "prayer": "mincha",
+      "label": {
+        "fr": "Min'ha",
+        "en": "Mincha"
+      },
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "relative": "sunset",
+      "offset": -15,
+      "notes": []
+    },
+    {
+      "id": "arvit",
+      "prayer": "arvit",
+      "label": {
+        "fr": "Arvit",
+        "en": "Arvit (Maariv)"
+      },
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "relative": "sunset",
+      "offset": 20,
+      "notes": [
+        {
+          "fr": "Suivi du chiour de Halakha",
+          "en": "Followed by the Halacha shiur"
+        }
+      ]
+    },
+    {
+      "id": "arvit-late",
+      "prayer": "arvit",
+      "label": {
+        "fr": "Arvit tardif",
+        "en": "Late Arvit"
+      },
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "time": "21:45",
+      "notes": [
+        {
+          "fr": "Après le Kollel du soir",
+          "en": "After night Kollel"
+        }
+      ]
+    }
+  ],
+  "shabbat": [
+    {
+      "id": "kabbalat-shabbat",
+      "prayer": "mincha",
+      "label": {
+        "fr": "Min'ha & Kabbalat Chabbat",
+        "en": "Mincha & Kabbalat Shabbat"
+      },
+      "days": [
+        5
+      ],
+      "relative": "candles",
+      "offset": 10,
+      "notes": []
+    },
+    {
+      "id": "shabbat-shacharit",
+      "prayer": "shacharit",
+      "label": {
+        "fr": "Cha'harit de Chabbat",
+        "en": "Shabbat Shacharit"
+      },
+      "days": [
+        6
+      ],
+      "time": "08:30",
+      "notes": [
+        {
+          "fr": "Kiddouch après l'office",
+          "en": "Kiddush after davening"
+        }
+      ]
+    },
+    {
+      "id": "shabbat-mincha",
+      "prayer": "mincha",
+      "label": {
+        "fr": "Min'ha de Chabbat",
+        "en": "Shabbat Mincha"
+      },
+      "days": [
+        6
+      ],
+      "relative": "havdalah",
+      "offset": -90,
+      "notes": [
+        {
+          "fr": "Suivi de la Séouda Chlichit",
+          "en": "Followed by Seudah Shlishit"
+        }
+      ]
+    },
+    {
+      "id": "motzei-shabbat-arvit",
+      "prayer": "arvit",
+      "label": {
+        "fr": "Arvit de Motsaé Chabbat",
+        "en": "Motzei Shabbat Arvit"
+      },
+      "days": [
+        6
+      ],
+      "relative": "havdalah",
+      "offset": 0,
+      "notes": [
+        {
+          "fr": "Havdala à la synagogue",
+          "en": "Havdalah in shul"
+        }
+      ]
+    }
+  ],
+  "roshChodesh": [
+    {
+      "id": "rc-shacharit",
+      "prayer": "shacharit",
+      "label": {
+        "fr": "Cha'harit de Roch 'Hodech",
+        "en": "Rosh Chodesh Shacharit"
+      },
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "time": "06:45",
+      "notes": [
+        {
+          "fr": "Hallel et Moussaf — commence 15 min plus tôt",
+          "en": "Hallel & Musaf — starts 15 min earlier"
+        }
+      ]
+    }
+  ],
+  "holidays": [
+    {
+      "id": "yom-tov-shacharit",
+      "prayer": "shacharit",
+      "label": {
+        "fr": "Cha'harit de Yom Tov",
+        "en": "Yom Tov Shacharit"
+      },
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "time": "08:30",
+      "notes": [
+        {
+          "fr": "Horaires spéciaux annoncés par WhatsApp",
+          "en": "Special times announced on WhatsApp"
+        }
+      ]
+    },
+    {
+      "id": "fast-day-shacharit",
+      "prayer": "shacharit",
+      "label": {
+        "fr": "Cha'harit — jour de jeûne",
+        "en": "Shacharit — fast day"
+      },
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "time": "06:45",
+      "notes": [
+        {
+          "fr": "Seli'hot et Avinou Malkénou",
+          "en": "Selichot and Avinu Malkeinu"
+        }
+      ]
+    }
+  ]
+}

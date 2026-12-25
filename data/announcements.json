@@ -1,0 +1,81 @@
+{
+  "_help": "Upcoming events. date: YYYY-MM-DD, time: HH:MM (optional). Past events are hidden automatically. 'highlight': true shows the event in the banner at the top of the home page.",
+  "announcements": [
+    {
+      "id": "melave-malka-shemot",
+      "type": "melave-malka",
+      "title": {
+        "fr": "Mélavé Malka communautaire",
+        "en": "Community Melave Malka"
+      },
+      "description": {
+        "fr": "Repas, chants et divré Torah. Ouvert à tous — inscription souhaitée.",
+        "en": "Dinner, singing and words of Torah. Open to all — please RSVP."
+      },
+      "date": "2027-01-02",
+      "time": "20:00",
+      "location": {
+        "fr": "Salle d'étude de la Yeshiva",
+        "en": "Yeshiva Beit Midrash"
+      },
+      "highlight": true
+    },
+    {
+      "id": "hilloula-baba-sali",
+      "type": "hilloula",
+      "title": {
+        "fr": "Hilloula de Baba Salé",
+        "en": "Hilloula of the Baba Sali"
+      },
+      "description": {
+        "fr": "Soirée d'étude et de prière en l'honneur du Tsadik, suivie d'une collation.",
+        "en": "An evening of learning and prayer in honour of the Tzaddik, followed by refreshments."
+      },
+      "date": "2027-01-12",
+      "time": "19:30",
+      "location": {
+        "fr": "Yeshiva",
+        "en": "Yeshiva"
+      },
+      "highlight": false
+    },
+    {
+      "id": "tu-bishvat",
+      "type": "holiday",
+      "title": {
+        "fr": "Tou Bichvat — Seder des fruits",
+        "en": "Tu BiShvat — Fruit Seder"
+      },
+      "description": {
+        "fr": "Seder traditionnel avec les sept espèces et divré Torah, motsaé Chabbat.",
+        "en": "Traditional seder with the seven species and words of Torah, on Motzei Shabbat."
+      },
+      "date": "2027-01-23",
+      "location": {
+        "fr": "Yeshiva",
+        "en": "Yeshiva"
+      },
+      "highlight": false,
+      "time": "19:45"
+    },
+    {
+      "id": "guest-speaker",
+      "type": "speaker",
+      "title": {
+        "fr": "Conférence d'un Rav invité d'Israël",
+        "en": "Guest lecture by a visiting Rav from Israel"
+      },
+      "description": {
+        "fr": "[Nom du conférencier et sujet à confirmer]",
+        "en": "[Speaker name and topic to be confirmed]"
+      },
+      "date": "2027-02-07",
+      "time": "20:15",
+      "location": {
+        "fr": "Yeshiva",
+        "en": "Yeshiva"
+      },
+      "highlight": false
+    }
+  ]
+}

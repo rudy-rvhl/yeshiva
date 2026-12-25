@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #050a16;
+  --color-navy-900: #0a1428;
+  --color-navy-800: #111e3a;
+  --color-navy-700: #1a2a4d;
+  --color-charcoal: #15171c;
+  --color-gold: #d4af37;
+  --color-gold-light: #ecd38c;
+  --color-gold-dark: #a8862a;
+  --color-cream: #f5efe0;
+  --color-cream-dim: #d9d1bf;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-hebrew: var(--font-frank), "Frank Ruhl Libre", "David", serif;
+
+  --animate-pulse-soft: pulse-soft 2.8s ease-in-out infinite;
+  --animate-shimmer: shimmer 6s linear infinite;
+
+  @keyframes pulse-soft {
+    0%, 100% { transform: scale(1); filter: drop-shadow(0 0 18px rgb(212 175 55 / 0.35)); }
+    50% { transform: scale(1.035); filter: drop-shadow(0 0 42px rgb(236 211 140 / 0.7)); }
+  }
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-navy-950);
+}
+
+body {
+  @apply bg-navy-950 text-cream font-sans antialiased;
+  min-height: 100dvh;
+}
+
+/* Returning visitors: hide the intro before React even loads (set by an inline script in <head>) */
+html[data-intro="seen"] #heikhal-intro {
+  display: none;
+}
+
+@layer components {
+  .glass {
+    @apply rounded-3xl border border-white/10 bg-navy-900/55 shadow-[0_8px_40px_-12px_rgb(0_0_0/0.6)] backdrop-blur-xl;
+  }
+  .glass-strong {
+    @apply rounded-3xl border border-white/10 bg-navy-900/75 shadow-[0_8px_40px_-12px_rgb(0_0_0/0.7)] backdrop-blur-2xl;
+  }
+  .glass-gold {
+    @apply rounded-3xl border border-gold/30 bg-gradient-to-br from-navy-800/70 to-navy-900/70 shadow-[0_0_40px_-16px_rgb(212_175_55/0.5)] backdrop-blur-xl;
+  }
+  .gold-text {
+    background: linear-gradient(110deg, #a8862a 0%, #ecd38c 25%, #d4af37 50%, #f7e7b4 70%, #a8862a 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-b from-gold-light to-gold px-6 py-3 font-semibold text-navy-950 shadow-[0_6px_24px_-6px_rgb(212_175_55/0.7)] transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-light disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cream/25 bg-white/5 px-6 py-3 font-medium text-cream backdrop-blur transition hover:border-gold/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-light;
+  }
+  .field {
+    @apply w-full rounded-xl border border-white/15 bg-navy-950/50 px-4 py-3 text-cream placeholder:text-cream/40 transition outline-none focus:border-gold/70 focus:ring-2 focus:ring-gold/25;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-cream-dim;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold tracking-[0.25em] text-gold uppercase;
+  }
+}
+
+/* Leaflet map theming */
+.leaflet-container {
+  background: #0a1428;
+  font-family: var(--font-sans);
+}
+.leaflet-control-attribution {
+  background: rgb(10 20 40 / 0.7) !important;
+  color: #d9d1bf !important;
+}
+.leaflet-control-attribution a {
+  color: #ecd38c !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* Cormorant uses old-style figures by default; times and amounts read better with lining figures */
+.font-serif {
+  font-feature-settings: "lnum" 1;
+}
