@@ -24,9 +24,6 @@ export const site = {
     province: "QC",
     postalCode: "H4W 2E1",
     country: { fr: "Canada", en: "Canada" },
-    phone: "[(514) 000-0000]",
-    phoneHref: "tel:+15140000000",
-    email: "[info@votre-yeshiva.org]",
     // Map pin (latitude / longitude). Find them by right-clicking the building in Google Maps.
     coordinates: { lat: 45.46605, lng: -73.66973 },
   },

@@ -165,7 +165,7 @@ const fr = {
   },
   newsletter: {
     title: "Restez connectés",
-    body: "Halakha quotidienne, rappels des offices et feuillet de Paracha hebdomadaire.",
+    body: "Rejoignez le groupe WhatsApp de la Yéchiva : annonces, événements, rappels des offices et divré Torah.",
     whatsapp: "Rejoindre le groupe WhatsApp",
     emailPh: "Votre courriel",
     subscribe: "S'abonner au feuillet",
@@ -345,7 +345,7 @@ const en: Dictionary = {
   },
   newsletter: {
     title: "Stay connected",
-    body: "Daily Halacha, minyan alerts and the weekly Parasha sheet.",
+    body: "Join the Yeshiva's WhatsApp group: announcements, events, minyan reminders and words of Torah.",
     whatsapp: "Join the WhatsApp group",
     emailPh: "Your email",
     subscribe: "Get the weekly sheet",

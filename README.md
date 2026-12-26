@@ -8,7 +8,7 @@ Bilingual (French / English) website for the Yeshiva, built with **Next.js (App 
 - Shabbat & Parasha updated every week from the **Hebcal API**, with an offline fallback
 - Video shiurim library with search, category filters and theater mode
 - Stripe donations: one-time or monthly, Chai presets, dedications, tax-receipt request, **Parnas Hayom**
-- About & contact: mission, leadership, interactive map, contact form, WhatsApp / newsletter sign-up
+- About: mission, leadership, address with interactive map and directions, WhatsApp group
 
 ---
 
@@ -82,7 +82,7 @@ Make sure you have permission to use the footage.
 
 | File | What to edit |
 |---|---|
-| `data/site.ts` | Name, address, phone, email, map pin, WhatsApp link, charity number, Rosh Yeshiva text and bio, mission, history, leadership |
+| `data/site.ts` | Name, address, map pin, WhatsApp link, charity number, Rosh Yeshiva text and bio, mission, history, leadership |
 | *(nothing to edit)* | **Minyanim** come live from [montreal.zmanim.now](https://montreal.zmanim.now/beth-yosef-meir-rav-cremesi): change a time there and the site follows within 30 minutes |
 | `data/minyanim.json` | Backup schedule, used only if zmanim.now is unreachable. `time: "07:00"` **or** `relative: "sunset"` / `"candles"` / `"havdalah"` + `offset` in minutes. `days`: 0 = Sunday … 6 = Saturday |
 | `data/shiurim.json` | Video classes. YouTube/Vimeo play inside the site (`videoId`); Torah-Box entries open Torah-Box (`url`, `thumbnail`) |
@@ -125,9 +125,9 @@ Dedication, Parnas Hayom date, tax-receipt request and mailing address are store
 
 > Interac Online is not offered by Stripe for online payments; Canadian bank payments go through ACSS pre-authorized debit.
 
-## 8. Contact form & newsletter
-Set `RESEND_API_KEY`, `EMAIL_FROM` and `CONTACT_TO_EMAIL` (https://resend.com). With `RESEND_AUDIENCE_ID`, newsletter sign-ups are
-added to that audience; otherwise the office receives an email for each sign-up. Without these keys, messages are only written to the server log.
+## 8. Contact
+There is no public phone or email: visitors are sent to the Yeshiva's WhatsApp group (`whatsappGroupUrl` in `data/site.ts`).
+Optional: with `RESEND_API_KEY`, `EMAIL_FROM` and `CONTACT_TO_EMAIL`, the Stripe webhook emails the office for each donation.
 
 ## 9. Accessibility & mobile
 - The intro can be skipped, works with the keyboard (Enter), and is replaced by a simple fade when the system asks for reduced motion.

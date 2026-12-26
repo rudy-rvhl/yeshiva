@@ -29,8 +29,11 @@ export function Footer() {
           <address className="space-y-1 text-sm text-cream-dim not-italic">
             <p>{c.addressLine1}</p>
             <p>{c.city}, {c.province} {c.postalCode}</p>
-            <p><a className="hover:text-gold-light" href={c.phoneHref}>{c.phone}</a></p>
-            <p><a className="hover:text-gold-light" href={`mailto:${c.email}`}>{c.email}</a></p>
+            <p>
+              <a className="hover:text-gold-light" href={site.whatsappGroupUrl} target="_blank" rel="noopener noreferrer">
+                WhatsApp ↗
+              </a>
+            </p>
           </address>
           <nav className="grid grid-cols-2 gap-2 text-sm" aria-label="Footer">
             <Link className="text-cream-dim hover:text-gold-light" href="/minyanim">{t.nav.minyanim}</Link>

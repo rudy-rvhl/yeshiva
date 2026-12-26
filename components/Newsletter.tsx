@@ -1,66 +1,27 @@
 "use client";
 
-import { useState } from "react";
 import { useI18n } from "@/lib/i18n/I18nProvider";
 import { site } from "@/data/site";
 
+/** "Stay connected" callout: the Yeshiva's WhatsApp group */
 export function Newsletter({ compact = false }: { compact?: boolean }) {
-  const { t, locale } = useI18n();
-  const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<"idle" | "sending" | "ok" | "error">("idle");
-
-  async function submit(e: React.FormEvent) {
-    e.preventDefault();
-    setStatus("sending");
-    try {
-      const res = await fetch("/api/newsletter", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, locale, website: "" }),
-      });
-      setStatus(res.ok ? "ok" : "error");
-    } catch {
-      setStatus("error");
-    }
-  }
-
+  const { t } = useI18n();
   return (
     <section className={`glass-gold relative overflow-hidden ${compact ? "p-6" : "p-8 sm:p-10"}`}>
       <div aria-hidden className="pointer-events-none absolute -top-20 -right-20 h-60 w-60 rounded-full bg-gold/15 blur-3xl" />
-      <div className={`relative grid gap-6 ${compact ? "" : "md:grid-cols-[1.2fr_1fr] md:items-center"}`}>
+      <div className={`relative flex flex-col gap-6 ${compact ? "" : "md:flex-row md:items-center md:justify-between"}`}>
         <div>
           <h2 className="font-serif text-3xl font-semibold text-cream">{t.newsletter.title}</h2>
           <p className="mt-2 text-cream-dim">{t.newsletter.body}</p>
-          <a
-            href={site.whatsappGroupUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 font-semibold text-[#06290f] transition hover:brightness-110"
-          >
-            <WhatsAppIcon /> {t.newsletter.whatsapp}
-          </a>
         </div>
-        {status === "ok" ? (
-          <p role="status" className="rounded-2xl border border-gold/30 bg-gold/10 p-4 text-gold-light">{t.newsletter.success}</p>
-        ) : (
-          <form onSubmit={submit} className="flex flex-col gap-3 sm:flex-row md:flex-col lg:flex-row">
-            <label className="sr-only" htmlFor={`nl-email-${compact ? "c" : "f"}`}>{t.newsletter.emailPh}</label>
-            <input
-              id={`nl-email-${compact ? "c" : "f"}`}
-              type="email"
-              required
-              autoComplete="email"
-              placeholder={t.newsletter.emailPh}
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className="field flex-1"
-            />
-            <button type="submit" className="btn-gold whitespace-nowrap" disabled={status === "sending"}>
-              {status === "sending" ? t.common.loading : t.newsletter.subscribe}
-            </button>
-            {status === "error" && <p role="alert" className="text-sm text-red-300">{t.common.error}</p>}
-          </form>
-        )}
+        <a
+          href={site.whatsappGroupUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-semibold text-[#06290f] transition hover:brightness-110"
+        >
+          <WhatsAppIcon /> {t.newsletter.whatsapp}
+        </a>
       </div>
     </section>
   );
