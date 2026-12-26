@@ -32,7 +32,7 @@ export const site = {
   },
 
   // WhatsApp group invite link (WhatsApp → group → Invite via link)
-  whatsappGroupUrl: "https://chat.whatsapp.com/REPLACE_WITH_INVITE_CODE",
+  whatsappGroupUrl: "https://chat.whatsapp.com/BRjjfV8Ez4j2E90TneAjCz",
 
   social: {
     youtube: "https://www.youtube.com/@REPLACE",
